@@ -1,0 +1,4 @@
+body{margin:0;background:#141217;color:#ece8ee;font:17px/1.6 -apple-system,system-ui,sans-serif}
+main{max-width:640px;margin:12vh auto;padding:32px;background:#1d1a21;border-radius:24px}
+h1{font-size:40px;margin:0 0 8px}h1 span{color:#ff4d6d}h2{margin-top:28px}a{color:#ff4d6d}
+.pill{display:inline-block;padding:8px 18px;border-radius:999px;background:#2a2530;margin-top:16px;text-decoration:none}
